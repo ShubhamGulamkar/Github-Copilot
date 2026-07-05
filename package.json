@@ -1,0 +1,12 @@
+{
+  "name": "expense-management-app",
+  "version": "1.0.0",
+  "description": "Full-stack expense management application",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ..",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "backend": "cd backend && npm start",
+    "backend-dev": "cd backend && npm run dev"
+  }
+}

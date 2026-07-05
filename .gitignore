@@ -1,0 +1,34 @@
+node_modules/
+expenses.db
+.env
+.DS_Store
+*.log
+exports/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+Debugging/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# Pytest
+.pytest_cache/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
