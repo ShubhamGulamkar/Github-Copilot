@@ -1,0 +1,96 @@
+C:\expense-management-app>git init
+Initialized empty Git repository in C:/expense-management-app/.git/
+
+C:\expense-management-app>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        README.md
+        backend/
+        frontend/
+        package.json
+        setup.bat
+        setup.sh
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\expense-management-app>git add .
+warning: in the working copy of 'setup.sh', LF will be replaced by CRLF the next time Git touches it
+
+C:\expense-management-app>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   README.md
+        new file:   backend/.env.example
+        new file:   backend/database.js
+        new file:   backend/middleware/auth.js
+        new file:   backend/package-lock.json
+        new file:   backend/package.json
+        new file:   backend/routes/auth.js
+        new file:   backend/routes/budgets.js
+        new file:   backend/routes/categories.js
+        new file:   backend/routes/expenses.js
+        new file:   backend/routes/reports.js
+        new file:   backend/server.js
+        new file:   frontend/assets/app.js
+        new file:   frontend/assets/styles.css
+        new file:   frontend/index.html
+        new file:   package.json
+        new file:   setup.bat
+        new file:   setup.sh
+
+
+C:\expense-management-app>git commit -m "Initial commit"
+[master (root-commit) 4ab3c16] Initial commit
+ 19 files changed, 6348 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 backend/.env.example
+ create mode 100644 backend/database.js
+ create mode 100644 backend/middleware/auth.js
+ create mode 100644 backend/package-lock.json
+ create mode 100644 backend/package.json
+ create mode 100644 backend/routes/auth.js
+ create mode 100644 backend/routes/budgets.js
+ create mode 100644 backend/routes/categories.js
+ create mode 100644 backend/routes/expenses.js
+ create mode 100644 backend/routes/reports.js
+ create mode 100644 backend/server.js
+ create mode 100644 frontend/assets/app.js
+ create mode 100644 frontend/assets/styles.css
+ create mode 100644 frontend/index.html
+ create mode 100644 package.json
+ create mode 100644 setup.bat
+ create mode 100644 setup.sh
+
+C:\expense-management-app>git branch -M main
+
+C:\expense-management-app>git branch
+* main
+
+C:\expense-management-app>git remote add origin https://github.com/ShubhamGulamkar/Github-Copilot.git
+
+C:\expense-management-app>git remote -v
+origin  https://github.com/ShubhamGulamkar/Github-Copilot.git (fetch)
+origin  https://github.com/ShubhamGulamkar/Github-Copilot.git (push)
+
+C:\expense-management-app>git push -u origin main
+Enumerating objects: 26, done.
+Counting objects: 100% (26/26), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (25/25), done.
+Writing objects: 100% (26/26), 52.91 KiB | 1.96 MiB/s, done.
+Total 26 (delta 2), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (2/2), done.                                                    
+To https://github.com/ShubhamGulamkar/Github-Copilot.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
